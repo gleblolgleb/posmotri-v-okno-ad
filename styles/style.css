@@ -47,8 +47,18 @@ ol {
   inline-size: 1140px;
 }
 
-.result {
+.result__video-container {
+  position: relative;
   inline-size: 711px;
+  block-size: 386px;
+  margin-block-end: 16px;
+}
+
+.result__video {
+  display: block;
+  inline-size: 100%;
+  block-size: 100%;
+  object-fit: cover;
 }
 
 .search-form {
