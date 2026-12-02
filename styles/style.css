@@ -201,6 +201,10 @@ ol {
   width: fit-content;
 }
 
+.search-form__label:has(.search-form__checkbox) {
+  cursor: pointer;
+}
+
 .search-form__textfield {
   inline-size: 225px;
   border: 0;
