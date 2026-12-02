@@ -76,9 +76,36 @@ ol {
   min-inline-size: 0;
 }
 
+.content__list {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
 .content__list-container {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
   block-size: 298px;
   overflow: auto;
+}
+
+.content__video-card {
+  display: flex;
+  align-items: flex-start;
+}
+
+.content__video-card-thumbnail {
+  inline-size: 194px;
+  min-inline-size: 194px;
+  block-size: 103px;
+  object-fit: cover;
+  object-position: center;
+}
+
+.content__video-card-description-container {
+  flex-grow: 1;
+  min-inline-size: 0;
 }
 
 /* Кастомный скроллбар */
